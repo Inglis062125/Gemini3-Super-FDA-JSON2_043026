@@ -1,0 +1,6 @@
+{
+  "name": "ReguSmart TFDA Agent",
+  "description": "An intelligent regulatory management platform for TFDA medical device audit rules, featuring AI rule generation, PDF trimming, and interactive dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
